@@ -3,7 +3,7 @@ from langchain_community.tools import DuckDuckGoSearchRun
 import json
 import pandas as pd
 from langchain_core.tools import tool
-from rag import search_documents
+# from rag import search_documents
 
 import pandas as pd
 from langchain_core.tools import tool
@@ -172,4 +172,4 @@ def book_appointment(patient_id: str, doctor_name: str, date_slot: str) -> str:
     })
 
 
-toolsx = [search_ddgs,get_available_slots,get_patient_appointments,book_appointment,tavily_tool,search_documents]
+toolsx = [search_ddgs,get_available_slots,get_patient_appointments,book_appointment,tavily_tool]
